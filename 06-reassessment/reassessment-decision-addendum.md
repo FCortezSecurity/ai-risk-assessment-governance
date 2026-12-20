@@ -1,7 +1,7 @@
 # Reassessment Decision Addendum
 
 **Document ID:** MEMO-002  
-**Version:** 1.0 — Draft  
+**Version:** 1.1 — Draft  
 **Organization:** Rio Grande Freight Solutions (fictional)  
 **System:** FreightDoc AI  
 **Assessment:** AI Risk Assessment & Governance Engagement  
@@ -20,7 +20,7 @@ The new evidence demonstrates meaningful progress in contractual data governance
 
 However, the evidence also identifies unresolved control weaknesses and limitations. Several activities were demonstrated only through simulated configurations, staging tests, limited samples, provider-generated records, or summaries rather than independently verified production evidence.
 
-**The reassessment conclusion is that all six findings remain open and partially remediated. All six residual risks remain High.**
+**The reassessment conclusion is that all six findings remain open and partially remediated. All six residual risks remain High. R-003 received a limited likelihood reduction from 4 — Likely to 3 — Possible, reducing its residual score from 16 to 12 while remaining High.**
 
 **Recommendation: Do not approve production deployment of FreightDoc AI at this time.**
 
@@ -53,7 +53,7 @@ Eleven simulated remediation evidence artifacts were reviewed.
 | REV-002 | AI data-use restriction enforcement | Five staging tests passed; production enforcement remains unverified. |
 | REV-003 | Privileged access review | Access review and five validation tests documented; independent production evidence remains incomplete. |
 | REV-004 | Updated AI acceptable-use policy | Policy approved; four of five employees completed training and acknowledgement. |
-| REV-005 | Human-review quality assurance | 19 of 20 discrepancies detected during primary review; the remaining error was caught during secondary review. |
+| REV-005 | Human-review quality assurance | 19 of 20 discrepancies detected during primary review; the remaining error was caught during secondary review before downstream use. |
 | REV-006 | AI security monitoring tests | Seven simulated monitoring tests produced expected alert outcomes. |
 | REV-007 | AI incident-response exercise | Updated procedure and tabletop completed; four improvement actions remain outstanding. |
 | REV-008 | Independent provider assurance summary | Limited independent assessment summary received; four exceptions identified. |
@@ -92,35 +92,67 @@ All seven mapped controls remain Partially Demonstrated.
 
 The reassessment recognizes improved evidence without equating documentation or simulated testing with sustained operating effectiveness.
 
+C-004 remains Partially Demonstrated. The human-review test provides evidence of improved performance in the limited simulated sample, but does not establish sustained operating effectiveness across representative production conditions.
+
+C-007 improved from Not Demonstrated to Partially Demonstrated because new validation and change-management evidence was supplied. This improvement does not establish that the failed initial validation criteria have been comprehensively resolved.
+
+No control was assessed as fully effective or operating effectively on a sustained basis.
+
 ## 6. Risk reassessment summary
 
-All six original residual risk ratings remain unchanged.
+The initial and reassessed residual risk ratings are compared below.
 
 | Risk ID | Risk subject | Initial residual rating | Reassessed residual rating |
 |---|---|---:|---:|
 | R-001 | Customer data handling and AI data use | 12 — High | 12 — High |
 | R-002 | Privileged and provider support access | 12 — High | 12 — High |
-| R-003 | AI-generated output errors | 16 — High | 16 — High |
+| R-003 | AI-generated output errors | 16 — High | 12 — High |
 | R-004 | AI-related security events | 12 — High | 12 — High |
 | R-005 | Third-party and subprocessor risk | 12 — High | 12 — High |
 | R-006 | AI validation and change management | 12 — High | 12 — High |
 
-### Rating interpretation
+### R-003 — Basis for the rating change
 
-The unchanged ratings do not mean remediation was ineffective.
+R-003 concerns employees accepting inaccurate AI-generated document information without identifying errors.
 
-The reassessment identified meaningful improvements, but the available evidence does not yet support a defensible reduction in likelihood or impact.
+REV-005 tested the human-review process using 20 synthetic freight documents containing planted discrepancies. Primary review identified 19 of 20 discrepancies. The remaining discrepancy was detected during secondary review before downstream use. All 20 discrepancies were therefore identified before downstream use in the simulated test.
+
+The test met the project-defined human-review acceptance thresholds, including the requirement that all incorrect outputs be corrected or rejected before downstream use.
+
+This provides evidence that the human-review safeguard can reduce the likelihood of inaccurate AI-generated information being accepted and used downstream without detection.
+
+The reassessment therefore reduces R-003 likelihood from 4 — Likely to 3 — Possible. Impact remains 4 — Major because the potential business consequences of an inaccurate output being accepted remain significant.
+
+The resulting residual score changes from 16 — High (4 × 4) to 12 — High (3 × 4).
+
+This is a limited likelihood adjustment, not a conclusion that the AI system is consistently accurate or ready for production.
+
+The remaining limitations include:
+
+- REV-005 used only 20 synthetic documents and does not establish sustained effectiveness across representative production conditions.
+- One employee remains untrained and unauthorized.
+- REV-010 failed the project-defined ambiguity-detection threshold, achieving 87.5% against a 100% requirement.
+- REV-010 also recorded two unsupported statements against a required threshold of zero.
+- REV-011 provides additional regression evidence, but its separate limited test population does not independently establish sustained resolution of the earlier failures.
+
+R-003 therefore remains High. F-003 and F-006 also remain open and partially remediated because the associated control and AI validation weaknesses have not been fully resolved.
+
+### Overall rating interpretation
+
+The reassessment identifies one evidence-supported residual risk reduction. The other five residual risk ratings remain unchanged.
+
+The unchanged ratings do not mean remediation was ineffective. They reflect the distinction between documented improvement and evidence sufficient to justify a change in the likelihood or impact of a specific risk.
 
 In particular:
 
 - Provider contractual commitments have not been fully verified through production evidence.
 - Privileged access improvements require sustained and independently supported review.
-- Human-review testing is limited and does not eliminate the risk of missed AI errors.
+- Human-review testing supports a limited reduction in R-003 likelihood but does not eliminate the risk of missed AI errors.
 - AI output validation failed two project-defined acceptance criteria.
 - Provider assurance exceptions remain unresolved or incompletely remediated.
 - Monitoring, incident response, and change-management effectiveness have not been demonstrated over a sustained operating period.
 
-The highest reassessed residual risk remains R-003 at 16 — High.
+All six risks remain High after reassessment.
 
 ## 7. Remaining remediation requirements
 
@@ -178,7 +210,7 @@ This document records the subsequent reassessment and does not replace, overwrit
 
 The reassessment demonstrates progress in the governance and security of the proposed FreightDoc AI workflow.
 
-However, remediation evidence remains insufficient to conclude that the identified risks have been reduced to an acceptable level for production deployment.
+One residual risk rating, R-003, was reduced from 16 to 12 based on improved simulated human-review results. The other five residual risk ratings remain unchanged.
 
 All six findings remain open and partially remediated. All six residual risks remain High.
 

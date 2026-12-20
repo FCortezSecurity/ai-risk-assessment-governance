@@ -19,6 +19,27 @@ A simulated GRC consulting engagement assessing the security, privacy, governanc
 
 ---
 
+## Executive Summary
+
+This project simulates a GRC consulting engagement evaluating a proposed third-party AI document-processing service for a fictional freight and logistics company.
+
+The assessment identified six High-severity findings involving data governance, privileged access, human oversight, security monitoring, provider assurance, and AI output validation.
+
+The reassessment evaluated eleven simulated remediation evidence artifacts and seven mapped controls. One risk rating was reduced based on demonstrated improvement in human-review performance. The other five risk ratings remained unchanged.
+
+**Final recommendation: Do not approve production deployment.**
+
+All six risks remain High, all six findings remain open and partially remediated, and no High residual risk has been accepted.
+
+Key assessment documents:
+
+- [Findings Report](04-findings/findings-report.md)
+- [Risk Register](03-risk/risk-register.md)
+- [Control Mapping](03-risk/control-mapping.md)
+- [Initial Decision Memo](05-decision/decision-memo.md)
+- [Management Response](05-decision/management-response.md)
+- [Reassessment Decision Addendum](06-reassessment/reassessment-decision-addendum.md)
+
 ## 1. Project Overview
 
 This project simulates a GRC consulting engagement assessing the risks of introducing an AI-enabled document-processing service into a freight and customs business workflow.
@@ -117,11 +138,24 @@ A project-defined 5×5 likelihood and impact methodology is used.
 | 10–16 | High |
 | 17–25 | Critical |
 
-Inherent and residual risk are documented separately.
+Inherent risk represents risk before considering controls. Initial residual risk reflects the initial assessment of existing controls. Reassessed residual risk reflects the subsequent evaluation of remediation evidence.
 
 Risk reductions require supporting evidence and a defensible rationale. Missing evidence does not automatically establish that a control is absent.
 
 The thresholds are project-defined assessment criteria, not regulatory or industry-mandated thresholds.
+
+### Risk Acceptance and Decision Authority
+
+The project uses the following risk acceptance criteria:
+
+| Risk Rating | Decision Criteria |
+|---|---|
+| Critical | Unacceptable. Deployment must not proceed. |
+| High | Requires an assigned owner, documented treatment plan and deadline, and explicit COO acceptance of each High risk before deployment can be considered. |
+| Moderate | May be accepted with monitoring within delegated management authority. |
+| Low | May proceed with normal monitoring. |
+
+The fictional COO retains final deployment approval and risk-acceptance authority. The IT/Security Lead coordinates assessment and remediation but cannot independently accept organizational risk.
 
 ## 4. Assessment Activities
 
@@ -147,27 +181,49 @@ The initial assessment identified six findings involving material AI governance,
 
 ### Findings
 
-| Finding ID | Assessment Area | Initial Severity |
-|---|---|---|
-| F-001 | Customer data lifecycle and AI data use | High |
-| F-002 | Privileged and provider support access | High |
-| F-003 | Human oversight and acceptable use | High |
-| F-004 | Security monitoring and incident response | High |
-| F-005 | Provider assurance and subprocessor oversight | High |
-| F-006 | AI validation and change management | High |
+| Finding ID | Assessment Area | Initial Severity | Current Status |
+|---|---|---|---|
+| F-001 | Customer data lifecycle and AI data use | High | Open — Partially Remediated |
+| F-002 | Privileged and provider support access | High | Open — Partially Remediated |
+| F-003 | Human oversight and acceptable use | High | Open — Partially Remediated |
+| F-004 | Security monitoring and incident response | High | Open — Partially Remediated |
+| F-005 | Provider assurance and subprocessor oversight | High | Open — Partially Remediated |
+| F-006 | AI validation and change management | High | Open — Partially Remediated |
 
-Seven controls were mapped to the findings and associated risks.
+Seven controls were mapped to the findings and associated risks. All seven were assessed as Partially Demonstrated during reassessment. None was considered fully demonstrated.
 
 ### Risk Assessment Results
 
-| Risk ID | Risk Area | Initial Residual Risk | Reassessed Residual Risk |
-|---|---|---|---|
-| R-001 | Customer data handling and AI data use | 12 — High | 12 — High |
-| R-002 | Privileged and provider support access | 12 — High | 12 — High |
-| R-003 | AI-generated output errors | 16 — High | 16 — High |
-| R-004 | AI-related security events | 12 — High | 12 — High |
-| R-005 | Third-party and subprocessor risk | 12 — High | 12 — High |
-| R-006 | AI validation and change management | 12 — High | 12 — High |
+The table distinguishes inherent risk, initial residual risk, and reassessed residual risk.
+
+| Risk ID | Risk Area | Inherent | Initial Residual | Reassessed Residual |
+|---|---|---:|---:|---:|
+| R-001 | Customer data handling and AI data use | 12 — High | 12 — High | 12 — High |
+| R-002 | Privileged and provider support access | 12 — High | 12 — High | 12 — High |
+| R-003 | AI-generated output errors | 16 — High | 16 — High | 12 — High |
+| R-004 | AI-related security events | 12 — High | 12 — High | 12 — High |
+| R-005 | Third-party and subprocessor risk | 12 — High | 12 — High | 12 — High |
+| R-006 | AI validation and change management | 12 — High | 12 — High | 12 — High |
+
+R-003 received a limited likelihood reduction from 4 (Likely) to 3 (Possible), while impact remained 4 (Major). The reduction was supported by the simulated human-review exercise, which demonstrated that all planted discrepancies were identified before downstream use.
+
+The risk remains High. The remaining limitations in AI output validation, employee training, sample size, and sustained effectiveness did not justify a lower rating.
+
+### Risk Heat Map
+
+The following matrix shows the reassessed risk positions using likelihood and impact. All six reassessed risks are currently positioned at likelihood 3 and impact 4.
+
+| Likelihood ↓ / Impact → | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| 5 — Almost Certain | | | | | |
+| 4 — Likely | | | | | |
+| 3 — Possible | | | | **R-001, R-002, R-003, R-004, R-005, R-006** | |
+| 2 — Unlikely | | | | | |
+| 1 — Rare | | | | | |
+
+For comparison, R-003 initially occupied likelihood 4 × impact 4 (16 — High). Its reassessed position is likelihood 3 × impact 4 (12 — High).
+
+The reassessment changed one score but did not change the overall risk category or deployment recommendation.
 
 ## 6. Remediation and Reassessment
 
@@ -186,7 +242,14 @@ The simulated remediation package includes eleven evidence artifacts covering:
 
 **Human oversight**
 
-A simulated quality assurance exercise tested 20 documents containing planted discrepancies. Primary review detected 19 of 20 discrepancies. The remaining discrepancy was detected during secondary review before downstream use.
+A simulated quality assurance exercise tested 20 documents containing planted discrepancies.
+
+- Primary review detected 19 of 20 discrepancies.
+- The remaining discrepancy was detected during secondary review.
+- All 20 discrepancies were identified before downstream use.
+- Four of five employees had completed training and acknowledgment.
+
+This supported a limited reduction in R-003 likelihood. The exercise was small, synthetic, and not evidence of sustained production effectiveness.
 
 **AI output validation**
 
@@ -197,6 +260,8 @@ A 40-document test achieved:
 - 95% summary factual accuracy.
 - 87.5% ambiguity detection, below the project's 100% acceptance criterion.
 - Two unsupported statements, failing the project's zero-tolerance criterion.
+
+These results did not support a reduction in R-006.
 
 **Security monitoring**
 
@@ -209,12 +274,16 @@ A simulated independent security assessment summary identified four exceptions. 
 ### Final Reassessment Outcome
 
 - Six findings remain open and partially remediated.
-- Seven controls were reassessed.
+- Seven controls were reassessed as Partially Demonstrated.
+- Five of six residual risk scores remained unchanged.
+- R-003 decreased from 16 to 12, but remained High.
 - All six residual risk ratings remain High.
-- No residual risk reduction was justified by the available simulated evidence.
 - No High residual risk was accepted.
+- Production deployment remains unapproved.
 
 The reassessment distinguishes documented remediation progress from verified production effectiveness.
+
+For the detailed evidence and scoring rationale, see the [Reassessment Decision Addendum](06-reassessment/reassessment-decision-addendum.md).
 
 ## 7. Management Recommendation
 
@@ -231,7 +300,7 @@ Before reconsidering deployment, management should require:
 5. Resolution of provider assurance exceptions and stronger subprocessor oversight.
 6. Successful AI validation against documented acceptance criteria, with independent testing and sustained monitoring.
 
-The fictional COO retains final deployment approval and risk-acceptance authority under the project's decision framework.
+Any proposed acceptance of a High residual risk requires explicit COO approval for that individual risk. No such acceptance has been documented in this simulated engagement.
 
 ## 8. Repository Structure
 
@@ -266,9 +335,8 @@ ai-risk-assessment-governance/
 │
 ├── 05-decision/
 │   ├── management-response.md
-│   ├── decision-memo-outline.md
+│   ├── decision-memo.md
 │   └── remediation-plan.md
-│
 ├── 06-reassessment/
 │   ├── reassessment-plan.md
 │   ├── remediation-evidence-register.md
@@ -282,6 +350,8 @@ ai-risk-assessment-governance/
 └── references/
     └── framework-mappings.md
 ```
+
+The decision memo is a completed initial decision document. The acceptable-use policy file remains an outline, not an approved organizational policy.
 
 ## 9. Professional Skills Demonstrated
 
