@@ -1,7 +1,7 @@
 # AI Assessment Evidence Analysis
 
 **Document ID:** EA-001  
-**Version:** 0.1 — Draft  
+**Version:** 0.2 — Draft  
 **Organization:** Rio Grande Freight Solutions (fictional)  
 **System:** FreightDoc AI  
 **Assessment:** AI Risk Assessment & Governance Engagement
@@ -19,6 +19,7 @@ The objective is to determine:
 - Whether the evidence supports a conclusion about control design or implementation.
 - What limitations prevent stronger conclusions.
 - Which control gaps require further investigation or risk assessment.
+- How the evidence supports formal findings and associated risks.
 
 Reviewing an artifact does not establish that the control it describes is implemented or operating effectively.
 
@@ -34,9 +35,11 @@ Reviewing an artifact does not establish that the control it describes is implem
 
 **Assessment:** The artifact provides a high-level description of the provider's claimed security practices. It does not establish that the described safeguards are implemented or effective.
 
-**Evidence limitation:** Provider statements are not independently corroborated.
+**Evidence limitation:** Provider statements are not independently corroborated. General change-management statements do not establish AI-specific validation or controlled evaluation of model behavior.
 
-**Follow-up needed:** Obtain supporting security documentation, control descriptions, and evidence of implementation and oversight.
+**Related finding:** F-006 — Insufficient Evidence of AI System Validation and Change Management.
+
+**Follow-up needed:** Obtain supporting security documentation, control descriptions, AI-specific validation results, and evidence of implementation and oversight.
 
 ### EV-002 — Data Processing and Retention
 
@@ -54,6 +57,8 @@ Reviewing an artifact does not establish that the control it describes is implem
 
 **Evidence limitation:** Retention, deletion, location, and secondary-use practices lack sufficient specificity and supporting evidence.
 
+**Related finding:** F-001 — Insufficient Assurance Over Customer Data Handling and AI Model Data Use.
+
 **Follow-up needed:** Obtain documented data-flow and retention details, deletion commitments, processing locations, and restrictions on secondary data use.
 
 ### EV-003 — Access Control Configuration
@@ -69,6 +74,8 @@ Reviewing an artifact does not establish that the control it describes is implem
 **Assessment:** The artifact describes several access-control safeguards, but the configuration summary does not independently demonstrate their implementation. Privileged and support access require additional scrutiny.
 
 **Evidence limitation:** No configuration exports, access-review records, or support-session evidence are provided.
+
+**Related finding:** F-002 — Insufficient Oversight of Privileged and Provider Support Access.
 
 **Follow-up needed:** Obtain current access-review records, privileged-access procedures, configuration evidence, and support-access audit records.
 
@@ -87,6 +94,8 @@ Reviewing an artifact does not establish that the control it describes is implem
 
 **Evidence limitation:** The document is a draft policy rather than evidence of an approved and operating governance program.
 
+**Related finding:** F-003 — Human Oversight Effectiveness Not Demonstrated.
+
 **Follow-up needed:** Obtain approval records, employee acknowledgements, training evidence, and policy enforcement procedures.
 
 ### EV-005 — Human Review Procedure
@@ -104,6 +113,8 @@ Reviewing an artifact does not establish that the control it describes is implem
 
 **Evidence limitation:** No operational records or testing results establish review quality or consistency.
 
+**Related finding:** F-003 — Human Oversight Effectiveness Not Demonstrated.
+
 **Follow-up needed:** Obtain completed review samples, quality-assurance results, escalation records, and employee training evidence.
 
 ### EV-006 — AI Processing Activity Logs
@@ -117,7 +128,11 @@ Reviewing an artifact does not establish that the control it describes is implem
 
 **Assessment:** The sample demonstrates that some activity records may be available. It also raises questions about detection of potentially malicious document content and oversight of provider support access.
 
-**Evidence limitation:** A limited sample does not establish complete logging coverage, effective alerting, or successful incident detection.
+**Evidence limitation:** A limited sample does not establish complete logging coverage, effective alerting, or successful incident detection. The instruction-like text does not establish a successful prompt injection or system compromise.
+
+**Related findings:**
+- F-002 — Insufficient Oversight of Privileged and Provider Support Access.
+- F-004 — Insufficient Monitoring and Detection of AI-Related Security Events.
 
 **Follow-up needed:** Obtain logging specifications, monitoring rules, alert records, support-session details, and evidence of log integrity and retention.
 
@@ -134,6 +149,8 @@ Reviewing an artifact does not establish that the control it describes is implem
 
 **Evidence limitation:** The draft procedure lacks measurable notification commitments and supporting exercise or operational evidence.
 
+**Related finding:** F-004 — Insufficient Monitoring and Detection of AI-Related Security Events.
+
 **Follow-up needed:** Obtain customer notification commitments, incident severity criteria, response exercise results, and AI-specific incident handling procedures.
 
 ### EV-008 — Provider Assurance Summary
@@ -149,7 +166,11 @@ Reviewing an artifact does not establish that the control it describes is implem
 
 **Evidence limitation:** The underlying assurance report and supporting details are unavailable.
 
-**Follow-up needed:** Obtain the complete report or an appropriately detailed assurance package, including scope, period, exceptions, and relevant AI control coverage.
+**Related findings:**
+- F-005 — Insufficient Third-Party Transparency and Independent Assurance.
+- F-006 — Insufficient Evidence of AI System Validation and Change Management.
+
+**Follow-up needed:** Obtain the complete report or an appropriately detailed assurance package, including scope, period, exceptions, reviewer qualifications, and relevant AI control coverage.
 
 ### EV-009 — Subprocessor Disclosure
 
@@ -162,6 +183,8 @@ Reviewing an artifact does not establish that the control it describes is implem
 **Assessment:** The artifact establishes that external dependencies may be involved, but it does not provide enough information to evaluate their individual security and data-handling risks.
 
 **Evidence limitation:** The subprocessor chain and associated contractual safeguards cannot be adequately assessed.
+
+**Related finding:** F-005 — Insufficient Third-Party Transparency and Independent Assurance.
 
 **Follow-up needed:** Obtain a current subprocessor list, processing locations, service responsibilities, and relevant contractual and assurance information.
 
@@ -179,6 +202,8 @@ Reviewing an artifact does not establish that the control it describes is implem
 
 **Evidence limitation:** The statement is not supported by technical enforcement evidence or detailed contractual restrictions.
 
+**Related finding:** F-001 — Insufficient Assurance Over Customer Data Handling and AI Model Data Use.
+
 **Follow-up needed:** Obtain explicit data-use commitments, technical safeguards, human-access restrictions, and evidence of enforcement.
 
 ## 3. Cross-cutting observations
@@ -191,11 +216,13 @@ The evidence review identifies several recurring themes:
 4. **Human oversight assurance:** A documented review procedure exists, but its effectiveness has not been demonstrated.
 5. **Monitoring and detection:** The available log sample raises questions about detection of malicious document content and oversight of sensitive activity.
 6. **Third-party transparency:** Subprocessor identities, locations, and contractual protections remain insufficiently documented.
-7. **AI-specific assurance:** Available provider assurance material does not adequately address AI model security and data governance.
+7. **AI-specific assurance:** Available provider assurance material does not adequately address AI model security, validation, and data governance.
+
+These observations form the evidentiary basis for the six formal findings documented in `04-findings/findings-report.md`.
 
 ## 4. Evidence limitations and interpretation
 
-The following principles apply to subsequent risk assessment:
+The following principles apply to the assessment:
 
 - Missing evidence is not automatically proof that a control does not exist.
 - A provider statement is not equivalent to independent verification.
@@ -203,34 +230,43 @@ The following principles apply to subsequent risk assessment:
 - A configuration summary is not equivalent to validated technical configuration.
 - A sample log is not proof of complete monitoring coverage.
 - A documented human-review procedure is not proof of effective human oversight.
+- General provider change-management statements do not establish AI-specific validation.
 - Uncertainty must be reflected in assessment limitations and risk reasoning rather than concealed.
 
 Where a control cannot be sufficiently established, its effectiveness must not be assumed.
 
-## 5. Preliminary areas requiring risk assessment
+The assessment distinguishes between:
 
-The evidence review identifies the following areas for further risk analysis:
+- **Documented condition:** What the available artifact actually states or demonstrates.
+- **Evidence limitation:** What cannot be established from the available material.
+- **Assessment conclusion:** The control or governance concern supported by the evidence.
+- **Risk implication:** The credible business consequence evaluated in the risk register.
 
-| Assessment area | Primary concern |
-|---|---|
-| Data protection | Unclear retention, deletion, residency, and secondary data use |
-| Access control | Insufficient evidence of privileged and support-access oversight |
-| Human oversight | Unverified effectiveness of employee review |
-| AI security | Potential malicious instructions embedded in submitted documents |
-| Monitoring | Unverified detection and investigation capabilities |
-| Incident response | Unclear notification commitments and AI-specific readiness |
-| Third-party risk | Incomplete subprocessor transparency |
-| Provider assurance | Insufficient detail to establish independent control assurance |
-| Internal governance | Draft policy approval, training, and enforcement not demonstrated |
+## 5. Formal finding and evidence traceability
 
-These are preliminary assessment areas, not yet formally approved findings or scored risks.
+The following table records the direct evidence-to-finding relationships established during the initial assessment.
+
+| Finding ID | Finding | Supporting Evidence |
+|---|---|---|
+| F-001 | Insufficient Assurance Over Customer Data Handling and AI Model Data Use | EV-002, EV-010 |
+| F-002 | Insufficient Oversight of Privileged and Provider Support Access | EV-003, EV-006 |
+| F-003 | Human Oversight Effectiveness Not Demonstrated | EV-004, EV-005 |
+| F-004 | Insufficient Monitoring and Detection of AI-Related Security Events | EV-006, EV-007 |
+| F-005 | Insufficient Third-Party Transparency and Independent Assurance | EV-008, EV-009 |
+| F-006 | Insufficient Evidence of AI System Validation and Change Management | EV-001, EV-008 |
+
+These relationships are maintained in the findings report and evidence register. Related risks, controls, and remediation actions are documented in the risk register and control mapping.
 
 ## 6. Conclusion
 
-The evidence package provides enough information to identify meaningful control concerns and develop a preliminary risk assessment.
+The initial evidence package provides enough information to identify meaningful control and governance concerns and support a structured risk assessment.
 
-However, several important safeguards remain supported only by provider statements, draft procedures, or limited simulated records.
+The evidence review resulted in six formal findings. Each finding is linked to supporting evidence, associated risks, relevant controls, and proposed remediation actions.
 
-The next assessment stage will translate these observations into formal findings, map findings to risk events, and evaluate inherent and residual risk using the approved rating methodology.
+The initial risk assessment identified six High residual risks. Available evidence did not justify a reduction from inherent to residual risk ratings.
 
-**Status:** Draft — Initial evidence analysis completed.
+The findings and risk ratings are based on synthetic evidence and the project-defined assessment methodology. They do not represent verified deficiencies in a real provider or organization.
+
+The next stage is to evaluate the proposed remediation actions through a separate simulated evidence package and reassess whether the new evidence supports changes to control status and residual risk.
+
+**Status:** Draft — Initial evidence analysis completed and mapped to formal findings.
