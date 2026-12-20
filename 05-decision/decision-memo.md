@@ -1,13 +1,13 @@
 # Management Decision Memo — Initial Assessment (v1)
 
-**Document ID:** MEMO-001  
-**Version:** 1.0 — Initial Assessment  
-**Organization:** Rio Grande Freight Solutions (fictional)  
-**System:** FreightDoc AI  
-**AI Service Provider:** Northstar AI Solutions (fictional)  
+**Document ID:** MEMO-001
+**Version:** 1.0 — Initial Assessment
+**Organization:** Rio Grande Freight Solutions (fictional)
+**System:** FreightDoc AI
+**AI Service Provider:** Northstar AI Solutions (fictional)
 **Assessment Status:** Initial assessment complete — deployment decision pending
 
-> **SYNTHETIC — SIMULATED MANAGEMENT DOCUMENT**  
+> **SYNTHETIC — SIMULATED MANAGEMENT DOCUMENT**
 > This memo presents the results of a fictional AI risk assessment. All organizations, systems, evidence, findings, and management roles are simulated. This document does not represent an actual deployment decision or authorization.
 
 ## 1. Executive summary
@@ -114,7 +114,7 @@ The assessment identified six risks.
 - Moderate risks: 0
 - Low risks: 0
 
-All six risks retained their inherent ratings because available evidence did not demonstrate sufficient implemented and effective safeguards to justify residual risk reduction.
+All six initial residual ratings were equal to their inherent ratings because available evidence did not demonstrate sufficient implemented and effective safeguards to justify control-related risk reduction.
 
 The ratings reflect the project's defined assessment methodology and are not industry-wide or regulatory thresholds.
 

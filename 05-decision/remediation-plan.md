@@ -1,12 +1,13 @@
 # Remediation Plan
 
-**Document ID:** REM-001  
-**Version:** 0.1 — Draft  
-**Organization:** Rio Grande Freight Solutions (fictional)  
-**System:** FreightDoc AI  
+**Document ID:** REM-001
+**Version:** 1.0 — Initial Remediation Plan
+**Organization:** Rio Grande Freight Solutions (fictional)
+**System:** FreightDoc AI
 **AI Service Provider:** Northstar AI Solutions (fictional)
 
-> **SYNTHETIC — SIMULATED ASSESSMENT DOCUMENT**  
+> **SYNTHETIC — SIMULATED ASSESSMENT DOCUMENT**
+>
 > This remediation plan contains fictional recommendations and proposed management actions. It does not represent completed remediation or commitments made by a real organization.
 
 ## 1. Purpose
@@ -27,6 +28,7 @@ Remediation completion must be supported by evidence. A provider statement or ma
 - Critical deployment prerequisites must be completed before production use.
 - Risk ratings must not be reduced until remediation evidence has been evaluated.
 - Any accepted residual risk must follow the approval authority established in the engagement charter.
+- Completion of an action does not automatically establish control effectiveness or authorize deployment.
 
 ## 3. Remediation action register
 
@@ -61,7 +63,7 @@ The organization can establish what information is processed, where it is proces
 
 Material uncertainties must be resolved or explicitly addressed through an approved risk decision before deployment.
 
-**Status:** Proposed — Not started.
+**Initial status:** Proposed — Not started.
 
 ---
 
@@ -99,7 +101,7 @@ Privileged and provider support access is governed by documented authorization, 
 
 Evidence must be sufficient to establish that the process is implemented, not merely described.
 
-**Status:** Proposed — Not started.
+**Initial status:** Proposed — Not started.
 
 ---
 
@@ -111,7 +113,7 @@ Evidence must be sufficient to establish that the process is implemented, not me
 - **Related controls:** C-004
 - **Accountable owner:** Business Process Owner
 - **Responsible party:** Rio Grande business management and affected employees
-- **Target completion:** Before pilot use.
+- **Target completion:** Before any authorized pilot use.
 
 **Required actions:**
 
@@ -137,7 +139,7 @@ Employees understand permitted AI use and consistently follow documented verific
 
 Management can evaluate review effectiveness using retained evidence and defined quality criteria.
 
-**Status:** Proposed — Not started.
+**Initial status:** Proposed — Not started.
 
 ---
 
@@ -176,7 +178,7 @@ The organization can establish how relevant security events are identified, inve
 
 AI-related incident scenarios must be addressed by documented response procedures.
 
-**Status:** Proposed — Not started.
+**Initial status:** Proposed — Not started.
 
 ---
 
@@ -215,7 +217,7 @@ Rio Grande has sufficient information to identify material third-party dependenc
 
 Unresolved assurance limitations must be documented and considered in the deployment decision.
 
-**Status:** Proposed — Not started.
+**Initial status:** Proposed — Not started.
 
 ---
 
@@ -227,7 +229,7 @@ Unresolved assurance limitations must be documented and considered in the deploy
 - **Related controls:** C-007
 - **Accountable owner:** Business Process Owner
 - **Responsible party:** Northstar AI Solutions for provider-side validation and change evidence; Business Process Owner for business acceptance
-- **Target completion:** Before pilot use, with ongoing monitoring after approval.
+- **Target completion:** Before any authorized pilot use, with ongoing monitoring after approval.
 
 **Required actions:**
 
@@ -252,18 +254,18 @@ Unresolved assurance limitations must be documented and considered in the deploy
 
 The organization has sufficient evidence to evaluate whether FreightDoc AI is suitable for its intended workflow and whether material changes are appropriately tested, documented, and communicated.
 
-**Status:** Proposed — Not started.
+**Initial status:** Proposed — Not started.
 
 ## 4. Remediation summary
 
-| Action ID | Primary risk | Priority | Target |
+| Action ID | Primary risk(s) | Priority | Target |
 |---|---|---|---|
 | RA-001 | R-001 | High | Before deployment approval |
 | RA-002 | R-002 | High | Before deployment approval |
-| RA-003 | R-003 | High | Before pilot use |
-| RA-004 | R-004 | High | Before deployment approval |
+| RA-003 | R-003 | High | Before authorized pilot use |
+| RA-004 | R-002, R-004 | High | Before deployment approval |
 | RA-005 | R-005 | High | Before deployment approval |
-| RA-006 | R-006 | High | Before pilot use; ongoing thereafter |
+| RA-006 | R-003, R-006 | High | Before authorized pilot use; ongoing thereafter |
 
 ## 5. Deployment dependencies
 
@@ -276,18 +278,26 @@ The following items are proposed deployment prerequisites:
 - Sufficient provider and subprocessor assurance.
 - AI performance validation and controlled change-management arrangements.
 
-A completed action must not automatically be interpreted as acceptance of the associated risk.
+Completion of a remediation action does not automatically establish control effectiveness or constitute risk acceptance.
+
+Any pilot or production use remains prohibited until the applicable deployment prerequisites are evaluated, residual risks are reassessed, and the required approval is obtained.
 
 Residual risks must be reassessed using the approved methodology after supporting evidence is reviewed.
+
+Critical residual risks prevent deployment. Any remaining High residual risks require documented treatment, accountable ownership, deadlines, and explicit COO acceptance if deployment is subsequently considered. The COO retains final deployment approval authority.
 
 ## 6. Remediation tracking
 
 Management responses, named individual assignments, and calendar due dates will be added when the fictional management team reviews the findings and approves its treatment decisions.
 
-The current target milestones are proposed planning requirements, not evidence that management has accepted or completed the work.
+The target milestones in this document are proposed planning requirements, not evidence that management has accepted or completed the work.
+
+**Status interpretation:** The action statuses in this document represent the proposed state at the time of the initial assessment. They are retained as a historical planning baseline and do not reflect subsequent simulated remediation activity. Progress and evidence from the later reassessment are documented separately in `06-reassessment/`.
 
 ## 7. Document status
 
-**Status:** Draft — Six remediation actions defined.
+**Status:** Version 1.0 — Initial simulated remediation plan documented.
 
-**Next activity:** Prepare the management response and deployment decision framework, then perform a simulated reassessment using documented remediation evidence.
+**Historical context:** This document records proposed remediation actions at the conclusion of the initial assessment. Subsequent simulated remediation evidence and reassessment results are maintained in `06-reassessment/`.
+
+**Next activity at initial assessment:** Obtain management treatment decisions, assign individual owners and calendar deadlines, and collect evidence to support reassessment.

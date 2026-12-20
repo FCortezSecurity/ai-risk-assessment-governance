@@ -1,12 +1,12 @@
 # Management Response and Risk Treatment Decisions
 
-**Document ID:** MGT-001  
-**Version:** 0.1 — Draft  
-**Organization:** Rio Grande Freight Solutions (fictional)  
-**System:** FreightDoc AI  
+**Document ID:** MGT-001
+**Version:** 1.0 — Initial Management Response
+**Organization:** Rio Grande Freight Solutions (fictional)
+**System:** FreightDoc AI
 **AI Service Provider:** Northstar AI Solutions (fictional)
 
-> **SYNTHETIC — SIMULATED MANAGEMENT DOCUMENT**  
+> **SYNTHETIC — SIMULATED MANAGEMENT DOCUMENT**
 > This document represents a fictional management response for a simulated AI risk assessment. It does not represent actual approval, risk acceptance, or commitments by a real organization.
 
 ## 1. Purpose
@@ -25,7 +25,7 @@ However, the assessment identified material gaps involving customer data handlin
 
 Management recognizes that these gaps must be addressed before the proposed service is approved for operational deployment.
 
-The current assessment identifies six High residual risks. Management does not consider the available evidence sufficient to justify unconditional deployment approval.
+The initial assessment identified six High residual risks.Management does not consider the available evidence sufficient to justify unconditional deployment approval.
 
 ## 3. Management response by finding
 
@@ -74,7 +74,7 @@ The current assessment identifies six High residual risks. Management does not c
 
 - **Treatment decision:** Mitigate.
 - **Accountable owner:** Business Process Owner.
-- **Deployment dependency:** Required before pilot use.
+- **Deployment dependency:** Required before any authorized pilot use; no pilot or production use is currently approved.
 - **Risk acceptance:** Not accepted at this stage.
 
 ### F-004 — Insufficient Monitoring and Detection of AI-Related Security Events
@@ -122,7 +122,7 @@ The current assessment identifies six High residual risks. Management does not c
 
 - **Treatment decision:** Mitigate.
 - **Accountable owner:** Business Process Owner.
-- **Deployment dependency:** Required before pilot use.
+- **Deployment dependency:** Required before any authorized pilot use; no pilot or production use is currently approved.
 - **Risk acceptance:** Not accepted at this stage.
 
 ## 4. Management treatment summary
@@ -148,7 +148,7 @@ The following conditions must be considered before approval:
 4. The Business Process Owner confirms that operational safeguards and human oversight are ready.
 5. The IT/Security Lead presents the updated assessment and outstanding risks to the COO.
 
-Under the project-defined decision rules, Critical residual risks prevent deployment. High residual risks require explicit COO acceptance and documented treatment. The COO retains final deployment approval authority.
+Under the project-defined decision rules, Critical residual risks prevent deployment. High residual risks may be considered for conditional deployment approval only when each High risk has an accountable owner, documented treatment plan, and deadline, and the COO explicitly accepts each remaining High risk. The COO retains final deployment approval authority.
 
 ## 6. Management monitoring expectations
 
@@ -173,6 +173,6 @@ No actual management approval or risk acceptance is represented by this simulate
 
 ## 8. Document status
 
-**Status:** Draft — Simulated management responses documented.
+**Status:** Version 1.0 — Initial simulated management response documented; no actual approval or risk acceptance represented.
 
-**Next activity:** Prepare the initial deployment decision memo and reassessment package.
+**Next activity:** Maintain the documented remediation and reassessment records. Any future deployment decision must be supported by updated evidence, residual risk evaluation, and formal COO approval.

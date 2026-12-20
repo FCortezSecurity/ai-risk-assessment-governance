@@ -25,13 +25,13 @@ This project simulates a GRC consulting engagement evaluating a proposed third-p
 
 The assessment identified six High-severity findings involving data governance, privileged access, human oversight, security monitoring, provider assurance, and AI output validation.
 
-The reassessment evaluated eleven simulated remediation evidence artifacts and seven mapped controls. One risk rating was reduced based on demonstrated improvement in human-review performance. The other five risk ratings remained unchanged.
+The reassessment evaluated eleven simulated remediation evidence artifacts and seven mapped controls. One risk score was reduced based on demonstrated improvement in human-review performance. The other five risk scores remained unchanged.
 
-**Final recommendation: Do not approve production deployment.**
+**Final recommendation: Do not authorize pilot or production use of FreightDoc AI at this time.**
 
 All six risks remain High, all six findings remain open and partially remediated, and no High residual risk has been accepted.
 
-Key assessment documents:
+### Key assessment documents
 
 - [Findings Report](04-findings/findings-report.md)
 - [Risk Register](03-risk/risk-register.md)
@@ -138,7 +138,9 @@ A project-defined 5×5 likelihood and impact methodology is used.
 | 10–16 | High |
 | 17–25 | Critical |
 
-Inherent risk represents risk before considering controls. Initial residual risk reflects the initial assessment of existing controls. Reassessed residual risk reflects the subsequent evaluation of remediation evidence.
+Inherent risk represents exposure before considering relevant safeguards. Initial residual risk reflects the initial assessment of existing controls. Reassessed residual risk reflects the subsequent evaluation of remediation evidence.
+
+**Baseline scoring explanation:** FreightDoc AI is a proposed system that has not entered production. At the initial assessment baseline, documented procedures, provider statements, and proposed safeguards existed, but sufficient evidence of effective implementation and operation in the intended production environment was unavailable. Consequently, no control-related risk reduction was credited, and initial residual scores equal inherent scores for all six risks. This does not mean that no safeguards or policies existed.
 
 Risk reductions require supporting evidence and a defensible rationale. Missing evidence does not automatically establish that a control is absent.
 
@@ -205,25 +207,48 @@ The table distinguishes inherent risk, initial residual risk, and reassessed res
 | R-005 | Third-party and subprocessor risk | 12 — High | 12 — High | 12 — High |
 | R-006 | AI validation and change management | 12 — High | 12 — High | 12 — High |
 
-R-003 received a limited likelihood reduction from 4 (Likely) to 3 (Possible), while impact remained 4 (Major). The reduction was supported by the simulated human-review exercise, which demonstrated that all planted discrepancies were identified before downstream use.
+R-003 received a limited score reduction from 16 to 12. Its likelihood decreased from 4 (Likely) to 3 (Possible), while impact remained 4 (Major).
 
-The risk remains High. The remaining limitations in AI output validation, employee training, sample size, and sustained effectiveness did not justify a lower rating.
+The reduction was supported by the simulated human-review exercise, which demonstrated that all planted discrepancies were identified before downstream use.
 
-### Risk Heat Map
+The risk remains High. Remaining limitations in AI output validation, employee training, sample size, and sustained effectiveness did not justify a lower score.
 
-The following matrix shows the reassessed risk positions using likelihood and impact. All six reassessed risks are currently positioned at likelihood 3 and impact 4.
+### Risk Heat Maps
+
+The following matrices show the initial and reassessed risk positions.
+
+The heat maps use the project-defined risk bands:
+
+- 🟩 Low: 1–4
+- 🟨 Moderate: 5–9
+- 🟧 High: 10–16
+- 🟥 Critical: 17–25
+
+**Initial residual risk**
+
+| Likelihood ↓ / Impact → | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| 5 — Almost Certain | | | | | |
+| 4 — Likely | | | | 🟧 R-003 (16) | |
+| 3 — Possible | | | | 🟧 R-001, R-002, R-004, R-005, R-006 (12) | |
+| 2 — Unlikely | | | | | |
+| 1 — Rare | | | | | |
+
+**Reassessed residual risk**
 
 | Likelihood ↓ / Impact → | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|
 | 5 — Almost Certain | | | | | |
 | 4 — Likely | | | | | |
-| 3 — Possible | | | | **R-001, R-002, R-003, R-004, R-005, R-006** | |
+| 3 — Possible | | | | 🟧 R-001, R-002, R-003, R-004, R-005, R-006 (12) | |
 | 2 — Unlikely | | | | | |
 | 1 — Rare | | | | | |
 
-For comparison, R-003 initially occupied likelihood 4 × impact 4 (16 — High). Its reassessed position is likelihood 3 × impact 4 (12 — High).
+R-003 moved from likelihood 4 × impact 4 (16 — High) to likelihood 3 × impact 4 (12 — High).
 
-The reassessment changed one score but did not change the overall risk category or deployment recommendation.
+The other five risks remained at likelihood 3 × impact 4 (12 — High).
+
+The reassessment changed one risk score but did not change its overall risk category or the deployment recommendation.
 
 ## 6. Remediation and Reassessment
 
@@ -279,17 +304,27 @@ A simulated independent security assessment summary identified four exceptions. 
 - R-003 decreased from 16 to 12, but remained High.
 - All six residual risk ratings remain High.
 - No High residual risk was accepted.
-- Production deployment remains unapproved.
+- Pilot and production use remain unauthorized.
 
 The reassessment distinguishes documented remediation progress from verified production effectiveness.
 
 For the detailed evidence and scoring rationale, see the [Reassessment Decision Addendum](06-reassessment/reassessment-decision-addendum.md).
 
-## 7. Management Recommendation
+## 7. Management Recommendation and Remediation Priorities
 
-**Recommendation: Do not approve production deployment at this time.**
+**Recommendation: Do not authorize pilot or production use of FreightDoc AI at this time.**
 
 The available evidence demonstrates improvements in governance, documentation, testing, and control design. However, material gaps remain in production verification, independent assurance, recurring control effectiveness, and AI output reliability.
+
+### Recommended remediation priority
+
+The following sequence is a proposed management prioritization, not a change to finding severity or risk scores. Workstreams may proceed in parallel where resources permit.
+
+| Priority | Findings | Remediation Focus | Reason for Priority |
+|---|---|---|---|
+| 1 — Data and provider governance | F-001, F-005 | Verify data-use restrictions, retention and deletion controls, provider assurance exceptions, and subprocessor oversight. | Sensitive customer information and third-party dependencies create material confidentiality and service-continuity exposure. |
+| 2 — Access and security response | F-002, F-004 | Obtain production access evidence, validate privileged support controls, verify monitoring, and complete incident-response improvements. | Privileged access and delayed detection could enable or prolong a material security event. |
+| 3 — AI reliability and human oversight | F-003, F-006 | Complete employee training, strengthen human-review QA, resolve AI validation failures, and establish independent testing and change revalidation. | Unreliable AI outputs can affect downstream freight processing, while human oversight and validation remain incompletely demonstrated. |
 
 Before reconsidering deployment, management should require:
 
@@ -334,9 +369,10 @@ ai-risk-assessment-governance/
 │   └── findings-report.md
 │
 ├── 05-decision/
-│   ├── management-response.md
 │   ├── decision-memo.md
+│   ├── management-response.md
 │   └── remediation-plan.md
+│
 ├── 06-reassessment/
 │   ├── reassessment-plan.md
 │   ├── remediation-evidence-register.md
@@ -345,13 +381,15 @@ ai-risk-assessment-governance/
 │       ├── REV-001 through REV-011
 │
 ├── 07-governance/
-│   └── acceptable-use-policy-outline.md
+│   └── acceptable-use-policy.md
 │
 └── references/
     └── framework-mappings.md
 ```
 
-The decision memo is a completed initial decision document. The acceptable-use policy file remains an outline, not an approved organizational policy.
+The decision memo is a completed initial decision document.
+
+The `acceptable-use-policy.md` file is a complete proposed governance policy, not an approved or implemented organizational policy. REV-004 represents the separate simulated updated policy evidence used in reassessment.
 
 ## 9. Professional Skills Demonstrated
 
@@ -359,7 +397,7 @@ This project demonstrates practical GRC capabilities, including:
 
 - AI governance and risk assessment.
 - Risk identification, analysis, and prioritization.
-- Evidence collection, evaluation, and traceability.
+- Evidence evaluation, documentation, and traceability.
 - Control mapping and effectiveness assessment.
 - Third-party AI provider risk management.
 - Data governance and retention assessment.

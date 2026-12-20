@@ -1,13 +1,13 @@
 # Reassessment Decision Addendum
 
-**Document ID:** MEMO-002  
-**Version:** 1.1 — Draft  
-**Organization:** Rio Grande Freight Solutions (fictional)  
-**System:** FreightDoc AI  
-**Assessment:** AI Risk Assessment & Governance Engagement  
+**Document ID:** MEMO-002
+**Version:** 1.2 — Draft
+**Organization:** Rio Grande Freight Solutions (fictional)
+**System:** FreightDoc AI
+**Assessment:** AI Risk Assessment & Governance Engagement
 **Date:** December 20, 2026
 
-> **SYNTHETIC — SIMULATED MANAGEMENT ASSESSMENT DOCUMENT**  
+> **SYNTHETIC — SIMULATED MANAGEMENT ASSESSMENT DOCUMENT**
 > This document contains fictional assessment results and management recommendations based on simulated evidence. It does not represent an actual organizational deployment decision.
 
 ## 1. Executive summary
@@ -20,9 +20,9 @@ The new evidence demonstrates meaningful progress in contractual data governance
 
 However, the evidence also identifies unresolved control weaknesses and limitations. Several activities were demonstrated only through simulated configurations, staging tests, limited samples, provider-generated records, or summaries rather than independently verified production evidence.
 
-**The reassessment conclusion is that all six findings remain open and partially remediated. All six residual risks remain High. R-003 received a limited likelihood reduction from 4 — Likely to 3 — Possible, reducing its residual score from 16 to 12 while remaining High.**
+**The reassessment conclusion is that all six findings remain open and partially remediated. All seven mapped controls remain Partially Demonstrated. All six residual risks remain High. R-003 received a limited likelihood reduction from 4 — Likely to 3 — Possible, reducing its residual score from 16 to 12 while remaining High.**
 
-**Recommendation: Do not approve production deployment of FreightDoc AI at this time.**
+**Recommendation: Do not authorize pilot or production use of FreightDoc AI at this time.**
 
 The organization should continue remediation, obtain stronger implementation and operating-effectiveness evidence, and conduct another reassessment before reconsidering deployment.
 
@@ -52,7 +52,7 @@ Eleven simulated remediation evidence artifacts were reviewed.
 | REV-001 | Data processing and retention agreement | Improved contractual restrictions; technical implementation and deletion remain unverified. |
 | REV-002 | AI data-use restriction enforcement | Five staging tests passed; production enforcement remains unverified. |
 | REV-003 | Privileged access review | Access review and five validation tests documented; independent production evidence remains incomplete. |
-| REV-004 | Updated AI acceptable-use policy | Policy approved; four of five employees completed training and acknowledgement. |
+| REV-004 | Updated AI acceptable-use policy | Updated employee policy effective November 25; four of five employees completed training and acknowledgement. One employee remains untrained and unauthorized. |
 | REV-005 | Human-review quality assurance | 19 of 20 discrepancies detected during primary review; the remaining error was caught during secondary review before downstream use. |
 | REV-006 | AI security monitoring tests | Seven simulated monitoring tests produced expected alert outcomes. |
 | REV-007 | AI incident-response exercise | Updated procedure and tabletop completed; four improvement actions remain outstanding. |
@@ -156,7 +156,7 @@ All six risks remain High after reassessment.
 
 ## 7. Remaining remediation requirements
 
-The following requirements should be addressed before reconsidering production deployment.
+The following requirements should be addressed before reconsidering pilot or production use.
 
 | Remediation | Required follow-up |
 |---|---|
@@ -171,11 +171,11 @@ Completion must be supported by appropriate evidence. Administrative closure of 
 
 ## 8. Deployment recommendation
 
-**Recommended decision: Do not approve production deployment at this time.**
+**Recommended decision: Do not authorize pilot or production use of FreightDoc AI at this time.**
 
-The reassessment has not established sufficient control effectiveness to support production deployment.
+The reassessment has not established sufficient control effectiveness to support pilot or production use.
 
-The proposed use of FreightDoc AI should remain unapproved for production until:
+The proposed use of FreightDoc AI should remain unapproved until:
 
 1. Required remediation actions have been completed or formally evaluated.
 2. Supporting evidence has been reviewed for completeness, reliability, and relevance.
@@ -200,7 +200,7 @@ Individual remediation owners and calendar deadlines must be documented through 
 
 ## 10. Relationship to initial assessment memo
 
-This addendum supplements `05-decision/decision-memo-outline.md`, which contains the initial assessment decision memo.
+This addendum supplements `05-decision/decision-memo.md`, which contains the initial assessment decision memo.
 
 The initial assessment results and original risk ratings remain preserved.
 
@@ -212,9 +212,9 @@ The reassessment demonstrates progress in the governance and security of the pro
 
 One residual risk rating, R-003, was reduced from 16 to 12 based on improved simulated human-review results. The other five residual risk ratings remain unchanged.
 
-All six findings remain open and partially remediated. All six residual risks remain High.
+All six findings remain open and partially remediated. All seven mapped controls remain Partially Demonstrated. All six residual risks remain High.
 
-**The recommended management decision is to continue remediation and withhold production deployment approval pending further evidence and reassessment.**
+**The recommended management decision is to continue remediation and withhold pilot and production use authorization pending further evidence and reassessment.**
 
 ## 12. Document approval
 
